@@ -12,7 +12,7 @@
   <a href="mailto:dsali20838@gmail.com"><b>dsali20838@gmail.com</b></a>
 </p>
 
-<p align="center">I take machine learning ideas from raw data to something people can open and use.<br>My research right now is on language models and making sense of thousands of scientific papers.</p>
+<p align="center">I take ideas from raw data to something people can open and use.</p>
 
 <h3 align="center">
   <picture>
