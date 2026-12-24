@@ -1,31 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="546" viewBox="0 0 900 546" role="img" aria-label="Repository size (files per repo)">
-<rect x="1" y="1" width="898" height="544" rx="14" fill="#FFFFFF" stroke="#111111" stroke-width="2.5"/>
-<text x="28" y="44" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#111111">Repository size (files per repo)</text>
-<text x="246" y="93.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#111111" text-anchor="end">Fashnix (Android)</text>
-<rect x="260" y="70" width="537.7" height="34" fill="#D62828" stroke="#111111" stroke-width="2"/>
-<text x="807.7" y="93.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#111111">343</text>
-<text x="246" y="145.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#111111" text-anchor="end">VERDICT</text>
-<rect x="260" y="122" width="464.0" height="34" fill="#2A9D4B" stroke="#111111" stroke-width="2"/>
-<text x="734.0" y="145.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#111111">296</text>
-<text x="246" y="197.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#111111" text-anchor="end">ROOTS</text>
-<rect x="260" y="174" width="194.4" height="34" fill="#1F5FBF" stroke="#111111" stroke-width="2"/>
-<text x="464.4" y="197.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#111111">124</text>
-<text x="246" y="249.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#111111" text-anchor="end">Smart Medicine</text>
-<rect x="260" y="226" width="128.5" height="34" fill="#F77F00" stroke="#111111" stroke-width="2"/>
-<text x="398.5" y="249.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#111111">82</text>
-<text x="246" y="301.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#111111" text-anchor="end">Resora</text>
-<rect x="260" y="278" width="70.5" height="34" fill="#6A3D9A" stroke="#111111" stroke-width="2"/>
-<text x="340.5" y="301.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#111111">45</text>
-<text x="246" y="353.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#111111" text-anchor="end">Diabetes (BRFSS)</text>
-<rect x="260" y="330" width="43.9" height="34" fill="#7A4B2A" stroke="#111111" stroke-width="2"/>
-<text x="313.9" y="353.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#111111">28</text>
-<text x="246" y="405.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#111111" text-anchor="end">Blossom Compass</text>
-<rect x="260" y="382" width="9.4" height="34" fill="#D62828" stroke="#111111" stroke-width="2"/>
-<text x="279.4" y="405.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#111111">6</text>
-<text x="246" y="457.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#111111" text-anchor="end">Churn Prediction</text>
-<rect x="260" y="434" width="7.8" height="34" fill="#2A9D4B" stroke="#111111" stroke-width="2"/>
-<text x="277.8" y="457.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#111111">5</text>
-<line x1="260" y1="60" x2="260" y2="482" stroke="#111111" stroke-width="2.5"/>
-<line x1="260" y1="482" x2="840" y2="482" stroke="#111111" stroke-width="2.5"/>
-<text x="550.0" y="516" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#111111" text-anchor="middle">Number of files</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="830" viewBox="0 0 1000 830" role="img" aria-label="Biggest repositories (files)">
+<rect x="2" y="2" width="996" height="826" rx="18" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+<text x="36" y="58" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#111111">Biggest repositories (files)</text>
+<text x="382" y="134.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#111111" text-anchor="end">Fashnix</text>
+<rect x="400" y="96" width="472.8" height="52" fill="#D62828" stroke="#111111" stroke-width="3"/>
+<text x="886.8" y="134.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#111111">343</text>
+<text x="382" y="212.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#111111" text-anchor="end">VERDICT</text>
+<rect x="400" y="174" width="408.0" height="52" fill="#2A9D4B" stroke="#111111" stroke-width="3"/>
+<text x="822.0" y="212.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#111111">296</text>
+<text x="382" y="290.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#111111" text-anchor="end">ROOTS</text>
+<rect x="400" y="252" width="170.9" height="52" fill="#1F5FBF" stroke="#111111" stroke-width="3"/>
+<text x="584.9" y="290.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#111111">124</text>
+<text x="382" y="368.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#111111" text-anchor="end">Smart Medicine</text>
+<rect x="400" y="330" width="113.0" height="52" fill="#F77F00" stroke="#111111" stroke-width="3"/>
+<text x="527.0" y="368.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#111111">82</text>
+<text x="382" y="446.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#111111" text-anchor="end">Resora</text>
+<rect x="400" y="408" width="62.0" height="52" fill="#6A3D9A" stroke="#111111" stroke-width="3"/>
+<text x="476.0" y="446.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#111111">45</text>
+<text x="382" y="524.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#111111" text-anchor="end">Diabetes</text>
+<rect x="400" y="486" width="38.6" height="52" fill="#7A4B2A" stroke="#111111" stroke-width="3"/>
+<text x="452.6" y="524.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#111111">28</text>
+<text x="382" y="602.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#111111" text-anchor="end">Blossom</text>
+<rect x="400" y="564" width="8.3" height="52" fill="#D62828" stroke="#111111" stroke-width="3"/>
+<text x="422.3" y="602.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#111111">6</text>
+<text x="382" y="680.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#111111" text-anchor="end">Churn</text>
+<rect x="400" y="642" width="6.9" height="52" fill="#2A9D4B" stroke="#111111" stroke-width="3"/>
+<text x="420.9" y="680.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="800" fill="#111111">5</text>
+<line x1="400" y1="82" x2="400" y2="712" stroke="#111111" stroke-width="3"/>
+<line x1="400" y1="712" x2="910" y2="712" stroke="#111111" stroke-width="3"/>
+<text x="655.0" y="762" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#111111" text-anchor="middle">Number of files</text>
 </svg>
