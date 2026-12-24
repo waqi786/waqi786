@@ -37,7 +37,7 @@ Python, Signal processing, Machine Learning
 
 **BACAG** ([repository](https://github.com/waqi786/BACAG))
 Brand-aware ad generation pipeline. Builds datasets, trains layout models and generates controllable, brand-focused advertisements.
-Python, Diffusion models, Computer vision
+Python, Generative models, Computer vision
 
 <br>
 
