@@ -90,14 +90,14 @@
 </h3>
 
 <p align="center">
-  <a href="https://github.com/waqi786?tab=repositories"><img src="images/github.svg" width="417" alt="1,681 GitHub contributions in the last year, as of 24 December 2026"></a>
+  <a href="https://github.com/waqi786?tab=repositories"><img src="images/github-card.svg" width="417" alt="1,681 GitHub contributions in the last year, as of 24 December 2026"></a>
   <a href="https://www.kaggle.com/waqi786"><img src="images/kaggle-card.svg" width="417" alt="Kaggle Expert in Datasets, Notebooks and Discussions"></a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="images/badges-small.svg">
-    <img src="images/badges.svg" width="840" alt="21 Kaggle badges: 1 Year on Kaggle, 2 Years on Kaggle, 7 Day Streak, 30 Day Streak, Community Member, Learner, Stylish, Competitor, Getting Started, Research Competitor, Playground, Code Submitter, Python Coder, Code Uploader, Code Tagger, Code Forker, Dataset Creator, Dataset Documenter, Dataset Tagger, Bookmarker, Vampire">
+    <source media="(max-width: 600px)" srcset="images/kaggle-badges-small.svg">
+    <img src="images/kaggle-badges.svg" width="840" alt="21 Kaggle badges: Research Competitor, Competitor, Dataset Creator, Python Coder, Dataset Documenter, Code Submitter, 30 Day Streak, 2 Years on Kaggle, 1 Year on Kaggle, Playground, Getting Started, 7 Day Streak, Code Uploader, Community Member, Dataset Tagger, Code Tagger, Code Forker, Learner, Stylish, Bookmarker, Vampire">
   </picture>
 </p>
 
