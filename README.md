@@ -25,7 +25,7 @@
   <a href="https://waqi786.github.io/blossom-topic-compass/"><img src="images/demo-fast.gif" width="840" alt="ROOTS in use: 5,286 NeurIPS 2025 papers as one tree, coloured by reviewer scores"></a>
 </p>
 
-<p align="center">Every NeurIPS 2025 paper in one tree, coloured by what reviewers thought. Click any card to open it in your browser.</p>
+<p align="center">Click any card to open it in your browser.</p>
 
 <p align="center">
   <a href="https://roots-iclr2027.vercel.app"><img src="images/live-roots.svg" width="206" alt="ROOTS: ICLR 2027: Topic tree over all ICLR 2027 submissions. 40,768 papers, 126,315 reviews"></a>
