@@ -1,55 +1,60 @@
 # Waqar Ali
 
-Data Scientist, AI/ML Engineer and Data Engineer based in Lahore, Pakistan.
+Data Scientist, AI/ML Engineer and Data Engineer, Lahore, Pakistan.
 
-I work on machine learning systems from start to finish: the data pipeline, the model, the API that serves it, and the app that people use. I am most interested in messy real-world data where the result has to be useful to someone.
+I build machine learning research and products end to end: data pipelines, models, APIs, and the apps that use them. Most of my work sits between research and engineering, where the method has to hold up on real data.
 
-I am currently Chief Data Engineer at Optimus Automate, and I do research with Haw-Shiuan Chang at the University of Arizona on NLP and LLMs.
+## Highlights
 
----
-
-## Projects
-
-**Resora**: an AI research assistant with semantic search over 50,000+ papers, PRISMA-style screening and retrieval-augmented generation.
-Python, FastAPI, FAISS, LangChain. [Repository](https://github.com/waqi786/Resora)
-
-**Fashnix: What to Wear AI**: an Android wardrobe app that recognizes clothing on the device in under 100 ms and helps plan outfits.
-Kotlin, MobileNetV2, TensorFlow Lite, Firebase. [Repository](https://github.com/waqi786/fashnix-whattowear-ai)
-
-**Smart Medicine Recognition**: identifies medicines from pill images with 88.8% accuracy, plus a drug-interaction lookup.
-YOLO, CNN, Flask, SQLite. [Repository](https://github.com/waqi786/Smart-Medicine-Recognition-Application)
-
-**Diabetes Risk Prediction**: XGBoost model trained on 250K+ BRFSS health records, reaching 82.16% accuracy and 0.82 ROC-AUC, with SHAP explaining the key risk factors.
-Python, XGBoost, SHAP. [Repository](https://github.com/waqi786/Diabetes_Prediction_BRFSS)
-
-**Gym Tracker API**: a REST backend for workouts, exercises and training sessions.
-Python, FastAPI. [Repository](https://github.com/waqi786/gym-tracker)
-
-**Purchase Prediction, ML vs DL**: a comparison of classical machine learning and deep learning for predicting purchase behaviour.
-Scikit-learn, TensorFlow. [Repository](https://github.com/waqi786/Purchase-Prediction-ML-DL-Comparison)
-
-**McDonald's Sales Forecasting**: trend forecasting on 2021 to 2024 data with Linear Regression and Random Forest.
-Pandas, Scikit-learn. [Repository](https://github.com/waqi786/McDonalds_ML_Forecasting)
-
-More work is on my [portfolio](https://waqar-ali-chi.vercel.app/) and [GitHub](https://github.com/waqi786).
-
----
+- Research assistant in the Information Science department at the University of Arizona, working on NLP, LLMs and analysis of large scientific literature
+- Published paper on diabetes risk prediction (Zenodo, 2026), first author
+- One independent paper under peer review, plus two co-authored papers under review
+- Research collaborations in Japan, Malaysia, Saudi Arabia, Pakistan and Australia
+- 3x Kaggle Expert (Notebooks, Datasets and Discussions)
+- Chief Data Engineer at Optimus Automate, leading data architecture and AI automation
 
 ## Research
 
-- Diabetes risk prediction with BRFSS data, published on Zenodo (2026), first author
-- Independent paper, single first author, under peer review
-- Co-authored papers under review with teams in Saudi Arabia and Pakistan (NUST)
-- Research collaborations in Japan (sEMG and ML), Malaysia (diffusion models and computer vision) and Australia (Monash University)
-- Current work with the University of Arizona on topic taxonomy, research analytics and tools such as Blossom Topic Compass and NeurIPS Review Analytics
+**ROOTS** ([repository](https://github.com/waqi786/roots))
+Builds a 16-level research taxonomy from peer-review critiques, covering 40,768 papers and 126,315 reviews. Every node is checked with an entailment step, and the full pipeline is reproducible.
+Python, LLMs, NLP.
 
----
+**Blossom Topic Compass** ([repository](https://github.com/waqi786/blossom-topic-compass))
+Topic suggestion over a tree of NeurIPS papers, with an interactive viewer for exploring the structure.
+Python, Kaggle, NLP.
+
+**Diabetes Risk Prediction** (published, Zenodo 2026)
+XGBoost on 250K+ BRFSS health records. 82.16% accuracy and 0.82 ROC-AUC, with SHAP used to explain the main risk factors. Code is in [this repository](https://github.com/waqi786/Diabetes_Prediction_BRFSS).
+
+## Featured Projects
+
+**Fashnix: What to Wear AI** ([repository](https://github.com/waqi786/fashnix-whattowear-ai))
+Android wardrobe app with on-device clothing recognition, an AI stylist chat, outfit planning and closet analytics. Includes model training notebooks, Firebase backend and Cloud Functions.
+Kotlin, MobileNetV2, TensorFlow Lite, Firebase.
+
+**Smart Medicine Recognition** ([repository](https://github.com/waqi786/Smart-Medicine-Recognition-Application))
+Identifies medicines from pill images at 88.8% accuracy. Includes a Flask API, a medicine database with drug-interaction lookup, and full training and evaluation notebooks.
+TensorFlow, YOLO, CNN, Flask, SQLite.
+
+**Resora** ([repository](https://github.com/waqi786/Resora))
+Desktop research assistant for literature reviews, with semantic search over 50,000+ papers, PRISMA-style screening and retrieval-augmented generation.
+Python, PyQt5, FAISS, LangChain.
+
+**Gym Tracker API** ([repository](https://github.com/waqi786/gym-tracker))
+REST backend for workouts, exercises and training sessions, with documented endpoints.
+Python, FastAPI.
+
+## Other Work
+
+- [Purchase Prediction: ML vs DL](https://github.com/waqi786/Purchase-Prediction-ML-DL-Comparison): comparison of classical and deep learning models for predicting purchases
+- [McDonald's Sales Forecasting](https://github.com/waqi786/McDonalds_ML_Forecasting): trend forecasting on 2021 to 2024 data
+- [Customer Churn Prediction](https://github.com/waqi786/Customer-Churn-Prediction): end-to-end churn modelling
+
+More work is on my [portfolio](https://waqar-ali-chi.vercel.app/) and on [Kaggle](https://www.kaggle.com/waqi786).
 
 ## Skills
 
-Python, PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, Pandas, NumPy, FastAPI, Flask, Docker, MLflow, PostgreSQL, MySQL, SQL, Power BI, Kotlin, React, Linux, Git.
-
----
+Python, PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, NLP and LLMs (RAG, LangChain, FAISS), computer vision, statistical analysis, FastAPI, Flask, Docker, MLflow, SQL (MySQL, PostgreSQL, SQLite), Power BI, Kotlin, React, Linux, Git.
 
 ## Contact
 
