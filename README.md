@@ -20,24 +20,34 @@ I build machine learning research and products from start to finish: data pipeli
 ## Research
 
 **ROOTS** ([repository](https://github.com/waqi786/roots))
+
 Maps all 40,768 reviewed ICLR 2027 submissions into an entailment-checked topic tree. It links each research area to what reviewers criticise and praise, across 126,315 reviews.
-Python, LLMs, NLP
+
+*Stack: Python, LLMs, NLP*
 
 **Blossom Topic Compass** ([repository](https://github.com/waqi786/blossom-topic-compass))
+
 Hierarchical tree of 5,286 NeurIPS 2025 papers, built with Blossom matching, with LLM summaries at every node and an interactive viewer.
-Python, LLMs, vLLM
+
+*Stack: Python, LLMs, vLLM*
 
 **Diabetes Risk Prediction** (preprint, Zenodo 2026, [code](https://github.com/waqi786/Diabetes_Prediction_BRFSS))
+
 XGBoost on 250K+ BRFSS health records, with SHAP explaining the main risk factors. Reaches 82.16% accuracy and 0.82 ROC-AUC.
-Python, XGBoost, SHAP
+
+*Stack: Python, XGBoost, SHAP*
 
 **sEMG Load Estimation** ([repository](https://github.com/waqi786/sEMG_Load_Estimation))
+
 Estimates joint torque and load from surface EMG signals. Random Forest reaches 83.3% accuracy, and XGBoost reaches R² of 0.931, compared against 10+ ML and DL models. Joint work from the Japan collaboration.
-Python, Signal processing, Machine Learning
+
+*Stack: Python, Signal processing, Machine Learning*
 
 **BACAG** ([repository](https://github.com/waqi786/BACAG))
+
 Brand-aware ad generation pipeline. Builds datasets, trains layout models and generates controllable, brand-focused advertisements.
-Python, Generative models, Computer vision
+
+*Stack: Python, Generative models, Computer vision*
 
 <br>
 
@@ -56,28 +66,40 @@ Python, Generative models, Computer vision
 ## Featured Projects
 
 **Fashnix: What to Wear AI** ([repository](https://github.com/waqi786/fashnix-whattowear-ai))
+
 Android wardrobe app with on-device clothing recognition, an AI stylist chat, outfit planning and closet analytics. Includes training notebooks, a Firebase backend and Cloud Functions.
-Kotlin, MobileNetV2, TensorFlow Lite, Firebase
+
+*Stack: Kotlin, MobileNetV2, TensorFlow Lite, Firebase*
 
 **Smart Medicine Recognition** ([repository](https://github.com/waqi786/Smart-Medicine-Recognition-Application))
+
 Identifies medicines from pill images at 88.8% accuracy. Includes a Flask API, a medicine database with drug-interaction lookup, and full training and evaluation notebooks.
-TensorFlow, YOLO, CNN, Flask, SQLite
+
+*Stack: TensorFlow, YOLO, CNN, Flask, SQLite*
 
 **Resora** ([repository](https://github.com/waqi786/Resora))
+
 Desktop research assistant with semantic search over 50,000+ papers, PRISMA-style screening and retrieval-augmented generation.
-Python, PyQt5, FAISS, LangChain
+
+*Stack: Python, PyQt5, FAISS, LangChain*
 
 **RAG Pipeline with Cited Answers** ([repository](https://github.com/waqi786/rag-ragops))
+
 Ingests PDFs into Qdrant and answers questions with citations. The system abstains when the sources do not support an answer. Runs as a Dockerized, CPU-only FastAPI service with monitoring and evaluation.
-Python, FastAPI, Qdrant, Docker
+
+*Stack: Python, FastAPI, Qdrant, Docker*
 
 **ZEEL Game Feed** ([repository](https://github.com/waqi786/zeel-game-feed))
+
 A TikTok-style vertical feed of instantly playable mini-games, with a mobile-first React front end and a Node backend.
-React, Node.js
+
+*Stack: React, Node.js*
 
 **Gym Tracker API** ([repository](https://github.com/waqi786/gym-tracker))
+
 REST backend for workouts, exercises and training sessions.
-Python, FastAPI
+
+*Stack: Python, FastAPI*
 
 <br>
 
