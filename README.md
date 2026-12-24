@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="images/banner-small.svg">
-    <img src="images/banner.svg" width="840" alt="Waqar Ali. Data Scientist, AI/ML Engineer and Researcher. Chief Data Engineer at Optimus Automate. BS Data Science, University of the Punjab. 3 live research tools, 3x Kaggle Expert, 15+ freelance AI tasks, 6 research countries.">
+    <source media="(max-width: 600px)" srcset="images/hero-small.svg">
+    <img src="images/hero.svg" width="840" alt="Waqar Ali. Data Scientist, AI/ML Engineer and Researcher. Chief Data Engineer at Optimus Automate. BS Data Science, University of the Punjab.">
   </picture>
 </p>
 
@@ -91,7 +91,7 @@
 
 <p align="center">
   <a href="https://github.com/waqi786?tab=repositories"><img src="images/github.svg" width="417" alt="1,681 GitHub contributions in the last year, as of 24 December 2026"></a>
-  <a href="https://www.kaggle.com/waqi786"><img src="images/kaggle.svg" width="417" alt="Kaggle Expert in Datasets, Notebooks and Discussions"></a>
+  <a href="https://www.kaggle.com/waqi786"><img src="images/kaggle-card.svg" width="417" alt="Kaggle Expert in Datasets, Notebooks and Discussions"></a>
 </p>
 
 <p align="center">
@@ -100,32 +100,5 @@
     <img src="images/badges.svg" width="840" alt="21 Kaggle badges: 1 Year on Kaggle, 2 Years on Kaggle, 7 Day Streak, 30 Day Streak, Community Member, Learner, Stylish, Competitor, Getting Started, Research Competitor, Playground, Code Submitter, Python Coder, Code Uploader, Code Tagger, Code Forker, Dataset Creator, Dataset Documenter, Dataset Tagger, Bookmarker, Vampire">
   </picture>
 </p>
-
-<h3 align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="images/sec-more-small.svg">
-    <img src="images/sec-more.svg" width="840" alt="More about my work">
-  </picture>
-</h3>
-
-<details>
-<summary><b>Current roles and research collaborations</b></summary>
-<br>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="images/now-small.svg">
-    <img src="images/now.svg" width="840" alt="Research work with Asst. Prof. Haw-Shiuan Chang since Aug 2026. Chief Data Engineer, Optimus Automate, since Feb 2026. BS Data Science, University of the Punjab, since 2023.">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="images/collaborations-small.svg">
-    <img src="images/collaborations.svg" width="840" alt="Research work with people in the USA, Japan, Malaysia, Saudi Arabia, Pakistan and Australia">
-  </picture>
-</p>
-
-</details>
 
 <p align="center">My full CV is on my <a href="https://waqar-ali-chi.vercel.app/">portfolio</a>. If you work on similar problems, <a href="mailto:dsali20838@gmail.com">write to me</a>.</p>
