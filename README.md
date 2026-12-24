@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="images/intro-small.png">
-    <img src="images/intro.png" width="840" alt="Waqar Ali. Data Scientist, AI/ML Engineer and Researcher. Chief Data Engineer at Optimus Automate. BS Data Science, University of the Punjab. Designated Campus Colleague at the University of Arizona, 3 papers under review, 6 research countries, 3x Kaggle Expert.">
+    <source media="(max-width: 600px)" srcset="images/banner-small.png">
+    <img src="images/banner.png" width="840" alt="Waqar Ali. Data Scientist, AI/ML Engineer and Researcher. Chief Data Engineer at Optimus Automate. BS Data Science, University of the Punjab. Designated Campus Colleague at the University of Arizona, 3 papers under review, 6 research countries, 3x Kaggle Expert.">
   </picture>
 </p>
 
@@ -14,7 +14,12 @@
 
 <p align="center">I take machine learning ideas from raw data to something people can open and use.<br>My research right now is on language models and making sense of thousands of scientific papers.</p>
 
-<h3 align="center">Try my research</h3>
+<h3 align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="images/sec-research-small.png">
+    <img src="images/sec-research.png" width="840" alt="Try my research">
+  </picture>
+</h3>
 
 <p align="center">
   <a href="https://waqi786.github.io/blossom-topic-compass/"><img src="images/demo.gif" width="840" alt="ROOTS in use: 5,286 NeurIPS 2025 papers as one tree, coloured by reviewer scores"></a>
@@ -31,7 +36,12 @@
 
 <p align="center"><b>Code:</b> &nbsp;<a href="https://github.com/waqi786/roots">ROOTS ICLR</a> &nbsp;|&nbsp; <a href="https://github.com/waqi786/All_Papers_5286_2025_Neurips">ROOTS NeurIPS</a> &nbsp;|&nbsp; <a href="https://github.com/waqi786/Diabetes_Prediction_BRFSS">Diabetes Risk</a></p>
 
-<h3 align="center">Things I have built</h3>
+<h3 align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="images/sec-built-small.png">
+    <img src="images/sec-built.png" width="840" alt="Things I have built">
+  </picture>
+</h3>
 
 <p align="center">
   <a href="https://github.com/waqi786/sEMG_Load_Estimation"><img src="images/card-semg.png" width="206" alt="sEMG Load Estimation: Elbow load from muscle signals. 87.5% accuracy, 0.89 R², unseen people"></a>
@@ -44,7 +54,12 @@
   <a href="https://github.com/waqi786/gym-tracker"><img src="images/card-gym.png" width="206" alt="Gym Tracker API: REST API with login and roles. FastAPI Python, JWT login"></a>
 </p>
 
-<h3 align="center">What I work with</h3>
+<h3 align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="images/sec-tools-small.png">
+    <img src="images/sec-tools.png" width="840" alt="What I work with">
+  </picture>
+</h3>
 
 <p align="center">
   <picture>
@@ -53,7 +68,12 @@
   </picture>
 </p>
 
-<h3 align="center">Research interests</h3>
+<h3 align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="images/sec-interests-small.png">
+    <img src="images/sec-interests.png" width="840" alt="Research interests">
+  </picture>
+</h3>
 
 <p align="center">
   <picture>
@@ -62,14 +82,24 @@
   </picture>
 </p>
 
-<h3 align="center">GitHub and Kaggle</h3>
+<h3 align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="images/sec-activity-small.png">
+    <img src="images/sec-activity.png" width="840" alt="GitHub and Kaggle">
+  </picture>
+</h3>
 
 <p align="center">
   <a href="https://github.com/waqi786?tab=repositories"><img src="images/github.png" width="417" alt="1,675 GitHub contributions in the last year, as of 24 December 2026"></a>
   <a href="https://www.kaggle.com/waqi786"><img src="images/kaggle.png" width="417" alt="Kaggle Expert in Datasets, Notebooks and Discussions"></a>
 </p>
 
-<h3 align="center">More about my work</h3>
+<h3 align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="images/sec-more-small.png">
+    <img src="images/sec-more.png" width="840" alt="More about my work">
+  </picture>
+</h3>
 
 <details>
 <summary><b>Papers: submitted, under review and in progress</b></summary>
