@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/header-small.png">
-    <img src="assets/header.png" width="840" alt="Waqar Ali. Data Scientist, AI/ML Engineer and Researcher. Chief Data Engineer at Optimus Automate. BS Data Science, University of the Punjab. Designated Campus Colleague at the University of Arizona, 3 papers under review, 6 research countries, 3x Kaggle Expert.">
+    <source media="(max-width: 600px)" srcset="assets/intro-small.png">
+    <img src="assets/intro.png" width="840" alt="Waqar Ali. Data Scientist, AI/ML Engineer and Researcher. Chief Data Engineer at Optimus Automate. BS Data Science, University of the Punjab. Designated Campus Colleague at the University of Arizona, 3 papers under review, 6 research countries, 3x Kaggle Expert.">
   </picture>
 </p>
 
@@ -43,7 +43,7 @@ I like taking a machine learning idea all the way: getting the data in shape, tr
   <a href="https://github.com/waqi786/BACAG"><img src="assets/bacag.png" width="410" alt="BACAG: brand-aware ad generation, research in progress"></a>
 </p>
 
-**Also under review:** one paper as single first author and two as co-author.
+**Under review:** one paper as single first author and two as co-author.
 
 ## Projects
 
