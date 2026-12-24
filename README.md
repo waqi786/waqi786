@@ -1,128 +1,119 @@
-# 👋 Hi there! Datics Official are here :
+<div align="center">
 
----
-**Data Scientist** | **Kaggle 3x Expert** | **Machine Learning Expert** | **Deep Learning Specialist** | **AI Innovator** | **Python Programming** | **R Programming** | **C++ Programming** | **Statistical Modeling** | **Predictive Analytics** | **Data Mining** | **Big Data Technologies** | **SQL, MySQL, MongoDB, SQLite, Microsoft SQL Server & NoSQL Databases** | **Data Visualization Guru** | **Business Intelligence Analyst** | **Cloud Computing** | **TensorFlow & Keras Developer** | **Scikit-Learn Pro** | **Data Wrangling Specialist** | **Data Engineering** | **Feature Engineering Expert** | **Natural Language Processing (NLP) Specialist** | **Data-Driven Decision Maker** | **Tech Innovator** | **Data Governance & Compliance** | **Expert in Data Ethics** | **Time Series Analysis** | **Real-Time Data Processing** | **Advanced Excel** | **ETL (Extract, Transform, Load) Processes** | **Data Quality Assurance** | **Data Architecture** | **Data Integration** | **Statistical Analysis Software (SAS)** | **Matplotlib & Seaborn Visualizations** | **Business Analytics** | **Optimization Techniques** | **Algorithm Development** | **Text Mining** | **Data Strategy Consultant** | **A/B Testing & Experimentation** | **Causal Inference** | **Reinforcement Learning** | **Image Processing** | **Geospatial Data Analysis** | **Cloud Platforms (AWS, Azure, GCP)** | **Data Storytelling** | **Dashboard Development (Tableau, Power BI, Excel)** | **Data-Driven Marketing Strategies** | **Quantitative Analysis** | **Fraud Detection Techniques** | **Health Informatics** | **Social Media Analytics** | **Web Scraping** | **Continuous Integration/Continuous Deployment (CI/CD)** | **API Development & Integration** | **HTML & CSS** | **Web Developer** 
+# Hi, I'm Waqar Ali 👋
 
----
+### Data Scientist · AI/ML Engineer · Data Engineer
 
-## 📜 About 
+📍 Lahore, Pakistan &nbsp;|&nbsp; 🎓 BS Data Science, University of the Punjab
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-waqar--ali--chi.vercel.app-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white)](https://waqar-ali-chi.vercel.app/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-Expert-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/waqi786)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-waqi786-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/waqi786)
+[![Email](https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dsali20838@gmail.com)
 
-Hello! I'm Waqar Ali, a passionate Data Scientist currently studying at the University of the Punjab, Lahore. I’m enthusiastic about uncovering insights from complex datasets and applying machine learning algorithms to solve real-world problems. Based in Sadiqabad, Pakistan, I actively participate in Kaggle competitions to refine my skills and learn new technologies.
-
-🔭 I’m currently working on various data science projects and Kaggle competitions to enhance my practical skills.
-
-🌱 I’m learning advanced machine learning and data engineering techniques to stay at the forefront of technology.
-
-💬 Feel free to ask me anything. I'm always eager to connect with like-minded professionals.
+</div>
 
 ---
 
-## 🛠️ Skills & Tools
+I build machine learning systems from start to finish. That means the data pipeline, the model, the API behind it, and sometimes the mobile app that people actually use. I like problems where the data is messy and the answer has to be useful to someone.
+
+Right now I'm the **Chief Data Engineer at Optimus Automate**, where I handle data architecture and AI automation. I'm also doing research with **Haw-Shiuan Chang** at the University of Arizona, working on NLP, LLMs and research analytics.
 
 ---
 
-### Programming Languages
+## 🔭 What I'm working on
 
-| **Python** | **R** | **C++** | **HTML** | **CSS** | **JavaScript** |
-|------------|-------|---------|----------|---------|----------------|
-| ![Python](https://img.icons8.com/color/48/000000/python.png) | ![R](https://img.icons8.com/color/48/000000/r.png) | ![C++](https://img.icons8.com/color/48/000000/c-plus-plus.png) | ![HTML](https://img.icons8.com/color/48/000000/html-5.png) | ![CSS](https://img.icons8.com/color/48/000000/css3.png) | ![JavaScript](https://img.icons8.com/color/48/000000/javascript.png) |
-
----
-
-### Data Science Libraries
-
-| **[Pandas](https://pandas.pydata.org/)** | **[NumPy](https://numpy.org/)** | **[Scikit-learn](https://scikit-learn.org/)** | **[TensorFlow](https://www.tensorflow.org/)** | **[Keras](https://keras.io/)** | **[Statsmodels](https://www.statsmodels.org/)** | **[Matplotlib](https://matplotlib.org/)** | **[Seaborn](https://seaborn.pydata.org/)** |
-|-------------------------------------------|----------------------------------|------------------------------------------------|-----------------------------------------------|------------------------------|------------------------------------------------|------------------------------------------|--------------------------------------------|
+- Research on NLP and LLMs for organizing large sets of scientific papers
+- Interactive research tools, including **Blossom Topic Compass** and **NeurIPS Review Analytics**
+- A healthcare ML paper on diabetes risk, plus two more papers under review
+- Learning more about HPC, local LLM deployment and large-scale data engineering
 
 ---
 
-### Machine Learning & Deep Learning
+## 🚀 Featured Projects
 
-| **[XGBoost](https://xgboost.readthedocs.io/en/stable/)** | **[LightGBM](https://lightgbm.readthedocs.io/en/latest/)** | **[OpenCV](https://opencv.org/)** | **[PyTorch](https://pytorch.org/)** | **[NLTK](https://www.nltk.org/)** | **[spaCy](https://spacy.io/)** | **[CatBoost](https://catboost.ai/)** |
-|---------------------------------------------------------|---------------------------------------------------------|----------------------------------|-------------------------------|-------------------------------|--------------------------------|-------------------------|
-|                                                         |                                                         |                                  |                               |                               |                                |                         |
+| Project | What it does | Built with |
+|---|---|---|
+| **[Resora](https://github.com/waqi786/Resora)** | An AI research assistant with semantic search over 50,000+ papers, PRISMA-style screening and retrieval-augmented generation | Python, FastAPI, FAISS, LangChain |
+| **[Fashnix: What to Wear AI](https://github.com/waqi786/fashnix-whattowear-ai)** | An Android wardrobe app that recognizes clothing on the phone, runs in under 100 ms, and plans outfits | Kotlin, MobileNetV2, TFLite, Firebase |
+| **[Smart Medicine Recognition](https://github.com/waqi786/Smart-Medicine-Recognition-Application)** | Identifies medicines from pill images at 88.8% accuracy, with a drug-interaction lookup | YOLO, CNN, Flask, SQLite |
+| **[Diabetes Risk Prediction](https://github.com/waqi786/Diabetes_Prediction_BRFSS)** | XGBoost model on 250K+ BRFSS health records, 82.16% accuracy and 0.82 ROC-AUC, with SHAP for explaining risk factors | Python, XGBoost, SHAP |
+| **[Gym Tracker API](https://github.com/waqi786/gym-tracker)** | A REST backend for workouts, exercises and training sessions | Python, FastAPI |
+| **[Purchase Prediction: ML vs DL](https://github.com/waqi786/Purchase-Prediction-ML-DL-Comparison)** | Compares classical ML and deep learning models for predicting purchases | Scikit-learn, TensorFlow |
+| **[McDonald's Sales Forecasting](https://github.com/waqi786/McDonalds_ML_Forecasting)** | Trend forecasting on 2021 to 2024 data using Linear Regression and Random Forest | Pandas, Scikit-learn |
 
----
-
-### Data Visualization Tools
-
-| **[Tableau](https://www.tableau.com/)** | **[Power BI](https://powerbi.microsoft.com/)** | **[Plotly](https://plotly.com/)** | **[Excel](https://www.microsoft.com/en-us/microsoft-365/excel)** | **[Bokeh](https://bokeh.org/)** | **[Altair](https://altair-viz.github.io/)** |
-|------------------------------------------|--------------------------------------------------|----------------------------------|--------------------------------------------------------------|--------------------------------|---------------------------------|
-|                                          |                                                  |                                  |                                                              |                                |                                 |
-
----
-
-### Databases
-
-| **[MySQL](https://www.mysql.com/)** | **[PostgreSQL](https://www.postgresql.org/)** | **[SQLite](https://www.sqlite.org/)** | **[MongoDB](https://www.mongodb.com/)** | **[Apache Cassandra](https://cassandra.apache.org/)** | **[Microsoft SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)** |
-|--------------------------------------|------------------------------------------------|-------------------------------------|---------------------------------------|-----------------------------------------------------|--------------------------------------------------|
+More projects, including churn prediction, EDA work and Kaggle notebooks, are on my [portfolio](https://waqar-ali-chi.vercel.app/) and [GitHub](https://github.com/waqi786).
 
 ---
 
-### Development Tools
+## 📚 Research and Collaborations
 
-| **[Git](https://git-scm.com/)** | **[GitHub](https://github.com/)** | **[Jupyter](https://jupyter.org/)** | **[VS Code](https://code.visualstudio.com/)** | **[RStudio](https://www.rstudio.com/)** | **[Docker](https://www.docker.com/)** | **[Anaconda](https://www.anaconda.com/)** | **[Spyder](https://www.spyder-ide.org/)** |
-|-----------------------------------|-----------------------------------|-------------------------------------|-----------------------------------------|-------------------------------------------|---------------------------------|-------------------------------------|----------------------------------|
-
----
-
-### Cloud Platforms
-
-| **[AWS](https://aws.amazon.com/)** | **[Google Cloud Platform](https://cloud.google.com/)** | **[Azure](https://azure.microsoft.com/)** | **[IBM Cloud](https://www.ibm.com/cloud)** |
-|-------------------------------------|-------------------------------------------------------|----------------------------------------|---------------------------------------------|
+- **Diabetes risk prediction with BRFSS data**: published on Zenodo (2026), first author
+- **Independent paper**: under peer review, single first author
+- **Co-authored papers**: under review, with teams in Saudi Arabia and Pakistan (NUST)
+- **International collaborations**: Japan (sEMG and ML), Malaysia (diffusion models and computer vision), Australia (exploring work with Monash University)
 
 ---
 
-### Big Data Technologies
+## 🧠 Skills
 
-| **[Apache Hadoop](https://hadoop.apache.org/)** | **[Apache Spark](https://spark.apache.org/)** | **[Apache Kafka](https://kafka.apache.org/)** | **[Apache Flink](https://flink.apache.org/)** |
-|--------------------------------------------------|------------------------------------------------|-----------------------------------------------|-----------------------------------------------|
+**Machine Learning and Deep Learning**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+**Data Engineering and Backend**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+
+**Analysis and Visualization**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
+**Mobile, Web and Tools**
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 ---
 
-### Miscellaneous Tools
+## 📊 GitHub Stats
 
-| **[Scrapy](https://scrapy.org/)** | **[Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/)** | **[Dash](https://dash.plotly.com/)** | **[Flask](https://flask.palletsprojects.com/)** | **[FastAPI](https://fastapi.tiangolo.com/)** |
-|-------------------------------------|----------------------------------------------------------|---------------------------------|----------------------------------------------|-----------------------------------------|
+<div align="center">
 
----
-## 🌍 Featured Projects
+![Waqar's GitHub stats](https://github-readme-stats.vercel.app/api?username=waqi786&show_icons=true&theme=tokyonight&hide_border=true&count_private=false)
 
----
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=waqi786&layout=compact&theme=tokyonight&hide_border=true)
 
-| Project Title | Description | Link |
-|---------------|-------------|------|
-| **Customer Churn Prediction Using Machine Learning** | End-to-end customer churn prediction project using Python. | [View Project](https://github.com/waqi786/Customer-Churn-Prediction) |
-| **Global Electric Vehicles Sales Analysis 2010-2024** | Analyzing worldwide electric vehicle sales trends, growth, and market dynamics from 2010 to 2024. | [View Project](https://github.com/waqi786/Global-Electric-Vehicles-Sales-Analysis-2010-2024) |
-| **Remote Work Mental Health EDA** | An exploratory data analysis examining the impact of remote work on mental health, focusing on trends, challenges, and coping mechanisms during the pandemic. | [View Project](https://github.com/waqi786/Remote-Work-Mental-Health-EDA) |
-| **USA Rainfall Prediction** | A predictive analysis project aimed at forecasting rainfall patterns in the USA using historical weather data and machine learning algorithms. | [View Project](https://github.com/waqi786/USA-Rainfall-Prediction) |
-| **Climate Change Impact on Agriculture Analysis** | This project examines how climate change affects agricultural productivity by analyzing temperature and precipitation data alongside crop yield statistics, providing insights for sustainable farming practices. | [View Project](https://github.com/waqi786/Climate-Change-and-Agriculture-Analysis) |
-| **Ai Art Trends Analysis** | This project explores the evolution and trends of AI-generated art, analyzing various artworks, styles, and techniques to understand their impact on the art world and societal perceptions of creativity. |  [View Project](https://github.com/waqi786/Ai-Art-Trends-Analysis-) |
-| **Global Black Money Analysis** | This project investigates the patterns and implications of black money across various countries, utilizing data analysis to uncover hidden financial flows, tax evasion, and their effects on economies and governance. | [View Project](https://github.com/waqi786/Global-Black-Money-Analysis) |
+</div>
 
 ---
 
-## 🎓 Education
+## 🤝 Let's Connect
 
----
+I'm open to research collaborations, data science and AI roles, and interesting freelance projects. The easiest way to reach me is email.
 
-- **Bachelor of Science in Data Science**  
-  University of the Punjab, Lahore  
+📧 [dsali20838@gmail.com](mailto:dsali20838@gmail.com) &nbsp;·&nbsp; 🌐 [Portfolio](https://waqar-ali-chi.vercel.app/) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/waqi786) &nbsp;·&nbsp; 🏆 [Kaggle](https://www.kaggle.com/waqi786)
 
----
+<div align="center">
 
-## 📫 Connect with Me
+⭐ Thanks for visiting my profile.
 
-- [LinkedIn](https://www.linkedin.com/in/waqar-ali-a51297318/)
-- [Kaggle](https://www.kaggle.com/waqi786)
-- [Facebook](https://www.facebook.com/profile.php?id=61551055431852)
-- [Instagram](https://www.instagram.com/waqar_ali_data/?igsh=MWdtOXo0b2RmMzBkOA%3D%3D)
-- [Email](mailto:dsali20838@gmail.com)
-  
----
-
-## 🌐 Follow Me for Data Science Insights and Projects!
-
-![Follow Me](https://github.com/waqi786/waqi786/blob/main/360_F_219638680_LkaMuCMtZAcXdnX1oKNCuc2mkVWd4KZF.jpg)
+</div>
