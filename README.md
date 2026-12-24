@@ -63,8 +63,8 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="images/tools-small.svg">
-    <img src="images/tools.svg" width="840" alt="PyTorch, TensorFlow, Keras, Scikit-learn, Pandas, NumPy, Python, Transformers, LangChain, Jupyter, Plotly, MLflow, FastAPI, Flask, PostgreSQL, MySQL, SQLite, Docker, Kotlin, Android, Firebase, React, Linux, Git">
+    <source media="(max-width: 600px)" srcset="images/stack-small.svg">
+    <img src="images/stack.svg" width="840" alt="Scikit-learn, XGBoost, SHAP, SciPy, Clustering, Statsmodels, PyTorch, TensorFlow, Keras, CNNs, RNN / LSTM, Wav2Vec2, Transformers, LangChain, vLLM, FAISS, Embeddings, Word2Vec, MobileNetV2, TF Lite, Diffusion, LoRA / PEFT, RAG, AI Agents, Python, Jupyter, Pandas, NumPy, Plotly, Power BI, PostgreSQL, MySQL, SQLite, Redis, Firebase, Qdrant, FastAPI, Flask, Streamlit, Docker, MLflow, Grafana, Kotlin, Android, React, TypeScript, Linux, Git">
   </picture>
 </p>
 
