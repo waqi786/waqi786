@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="images/hero-small.svg">
-    <img src="images/hero.svg" width="840" alt="Waqar Ali. Data Scientist, AI/ML Engineer and Researcher. Chief Data Engineer at Optimus Automate. Final Year Data Science Student, University of the Punjab.">
+    <img src="images/hero.svg" width="840" alt="Waqar Ali. Data Scientist, AI/ML Engineer and Researcher. Chief Data Engineer at Optimus Automate. BS Data Science, University of the Punjab.">
   </picture>
 </p>
 
