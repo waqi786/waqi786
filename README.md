@@ -1,95 +1,84 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/intro-small.png">
-    <img src="assets/intro.png" width="840" alt="Waqar Ali. Data Scientist, AI/ML Engineer and Researcher. Chief Data Engineer at Optimus Automate. BS Data Science, University of the Punjab. Designated Campus Colleague at the University of Arizona, 3 papers under review, 6 research countries, 3x Kaggle Expert.">
+    <source media="(max-width: 600px)" srcset="images/intro-small.png">
+    <img src="images/intro.png" width="840" alt="Waqar Ali. Data Scientist, AI/ML Engineer and Researcher. Chief Data Engineer at Optimus Automate. BS Data Science, University of the Punjab. Designated Campus Colleague at the University of Arizona, 3 papers under review, 6 research countries, 3x Kaggle Expert.">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://waqar-ali-chi.vercel.app/"><b>Portfolio</b></a> &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://www.kaggle.com/waqi786"><b>Kaggle</b></a> &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/waqi786"><b>LinkedIn</b></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://waqar-ali-chi.vercel.app/"><b>Portfolio</b></a> &nbsp;|&nbsp;
+  <a href="https://www.kaggle.com/waqi786"><b>Kaggle</b></a> &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/waqi786"><b>LinkedIn</b></a> &nbsp;|&nbsp;
   <a href="mailto:dsali20838@gmail.com"><b>dsali20838@gmail.com</b></a>
 </p>
 
-I like taking a machine learning idea all the way: getting the data in shape, training the model, testing it honestly, and turning it into something people can open and use. Most of my research right now is on language models and how to make sense of thousands of scientific papers.
+<p align="center">I take machine learning ideas from raw data to something people can open and use.<br>My research right now is on language models and making sense of thousands of scientific papers.</p>
 
-## Where I am now
+<h3 align="center">Where I am now</h3>
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/now-small.png">
-    <img src="assets/now.png" width="840" alt="Designated Campus Colleague, University of Arizona, since Nov 2026. Research work with Asst. Prof. Haw-Shiuan Chang since Aug 2026. Chief Data Engineer, Optimus Automate, since Feb 2026. BS Data Science, University of the Punjab, since 2023.">
+    <source media="(max-width: 600px)" srcset="images/now-small.png">
+    <img src="images/now.png" width="840" alt="Designated Campus Colleague, University of Arizona, since Nov 2026. Research work with Asst. Prof. Haw-Shiuan Chang since Aug 2026. Chief Data Engineer, Optimus Automate, since Feb 2026. BS Data Science, University of the Punjab, since 2023.">
   </picture>
 </p>
 
-## Research interests
+<h3 align="center">Research interests</h3>
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/interests-small.png">
-    <img src="assets/interests.png" width="840" alt="Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, Large Language Models, Generative AI, Agentic AI, Supervised, Unsupervised and Reinforcement Learning, Robotics">
+    <source media="(max-width: 600px)" srcset="images/interests-small.png">
+    <img src="images/interests.png" width="840" alt="Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, Large Language Models, Generative AI, Agentic AI, Supervised Learning, Unsupervised Learning, Reinforcement Learning, Robotics">
   </picture>
 </p>
 
-## Research
-
-<p align="center">
-  <a href="https://github.com/waqi786/roots"><img src="assets/roots.png" width="410" alt="ROOTS, ICLR 2027: a topic tree over 40,768 papers and 126,315 reviews"></a>
-  <a href="https://github.com/waqi786/All_Papers_5286_2025_Neurips"><img src="assets/neurips.png" width="410" alt="ROOTS, NeurIPS 2025: a tree of 5,286 papers with LLM summaries"></a>
-  <a href="https://github.com/waqi786/rootshifthtml"><img src="assets/shift.png" width="410" alt="ROOTS-Shift: how NeurIPS topics changed from 2021 to 2025"></a>
-  <a href="https://doi.org/10.5281/zenodo.18976614"><img src="assets/diabetes.png" width="410" alt="Diabetes Risk Prediction, Zenodo preprint: 253,680 records, 82.16% accuracy, 0.82 ROC-AUC"></a>
-  <a href="https://github.com/waqi786/sEMG_Load_Estimation"><img src="assets/semg.png" width="410" alt="sEMG Load Estimation: 87.5% mean accuracy and 0.89 mean R2 on held-out subjects"></a>
-  <a href="https://github.com/waqi786/BACAG"><img src="assets/bacag.png" width="410" alt="BACAG: brand-aware ad generation, research in progress"></a>
-</p>
-
-**Under review:** one paper as single first author and two as co-author.
-
-## Projects
-
-<p align="center">
-  <a href="https://github.com/waqi786/fashnix-whattowear-ai"><img src="assets/fashnix.png" width="410" alt="Fashnix: Android wardrobe app with on-device AI"></a>
-  <a href="https://github.com/waqi786/Resora"><img src="assets/resora.png" width="410" alt="Resora: literature review workspace with semantic search over 50,000+ papers"></a>
-  <a href="https://github.com/waqi786/Smart-Medicine-Recognition-Application"><img src="assets/medicine.png" width="410" alt="Smart Medicine Recognition: pill identification with 88.8% test accuracy"></a>
-  <a href="https://github.com/waqi786/zeel-game-feed"><img src="assets/zeel.png" width="410" alt="ZEEL: a vertical feed of playable mini-games"></a>
-  <a href="https://github.com/waqi786/rag-ragops"><img src="assets/rag.png" width="410" alt="RAG with RAGOps: cited answers from PDFs with monitoring"></a>
-  <a href="https://github.com/waqi786/gym-tracker"><img src="assets/gym.png" width="410" alt="Gym Tracker API: FastAPI backend with JWT login"></a>
-</p>
-
-## What I work with
+<h3 align="center">Papers</h3>
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/tools-small.png">
-    <img src="assets/tools.png" width="840" alt="PyTorch, TensorFlow, Keras, Scikit-learn, Pandas, NumPy, Python, Transformers, LangChain, Jupyter, Plotly, MLflow, FastAPI, Flask, PostgreSQL, MySQL, SQLite, Docker, Kotlin, Android, Firebase, React, Linux, Git">
+    <source media="(max-width: 600px)" srcset="images/papers-small.png">
+    <img src="images/papers.png" width="840" alt="ROOTS (submitted): Entailment map of papers and reviewer scores; Single first author paper (under review): My own independent work; Co-authored paper (under review): With a research team in Saudi Arabia; Co-authored paper (under review): With an MS student at NUST, Pakistan; Diabetes risk, BRFSS (preprint): Statistics and machine learning on CDC data; VERDICT (writing): Data quality rules for small tables; PRECALM (writing): Faster app launches on phones; TRUE (in progress): Finding the real weaknesses of LLMs; ROOTS-Shift (in progress): How NeurIPS topics change over the years; BACAG (in progress): Brand-aware advertising generation; SoftTrace (in progress): Locating AI-edited regions in images; VISTA (in progress): Evidence from product reviews; LACUNA (proposal): Finding gaps in research literature; BEACON (proposal): When stored LLM answers go out of date; YAKT-C3R (proposal): Comparing claims across YouTube creators; PV Soiling (proposal): Computer vision for dusty solar panels">
   </picture>
 </p>
 
-<p align="center"><b>Also:</b> RAG, FAISS, LoRA/PEFT, XGBoost, SHAP, TensorFlow Lite, Diffusion Models, Power BI, SQL, C++, Java</p>
+<h3 align="center">Research and projects</h3>
 
-## GitHub and Kaggle
+<p align="center">
+  <a href="https://github.com/waqi786/roots"><img src="images/card-roots.png" width="206" alt="ROOTS: ICLR 2027: Topic tree over all ICLR 2027 submissions. 40,768 papers, 126,315 reviews"></a>
+  <a href="https://github.com/waqi786/All_Papers_5286_2025_Neurips"><img src="images/card-neurips.png" width="206" alt="ROOTS: NeurIPS 2025: Paper tree with LLM summaries at every node. 5,286 papers, 12 merge levels"></a>
+  <a href="https://waqi786.github.io/rootshifthtml/stacked.html"><img src="images/card-shift.png" width="206" alt="ROOTS-Shift: Five years of NeurIPS topics in one chart. 2021-25 NeurIPS, 165 sub-fields"></a>
+  <a href="https://doi.org/10.5281/zenodo.18976614"><img src="images/card-diabetes.png" width="206" alt="Diabetes Risk: Risk model with SHAP explanations. 82.16% accuracy, 0.82 ROC-AUC"></a>
+  <a href="https://github.com/waqi786/sEMG_Load_Estimation"><img src="images/card-semg.png" width="206" alt="sEMG Load Estimation: Elbow load from muscle signals. 87.5% accuracy, 0.89 R², unseen people"></a>
+  <a href="https://github.com/waqi786/BACAG"><img src="images/card-bacag.png" width="206" alt="BACAG: Brand-aware ads, still being built. 1 to 5 references, LoRA fine-tuning"></a>
+  <a href="https://github.com/waqi786/fashnix-whattowear-ai"><img src="images/card-fashnix.png" width="206" alt="Fashnix: Outfit ideas from on-device vision. under 100 ms inference, Kotlin TFLite"></a>
+  <a href="https://github.com/waqi786/Resora"><img src="images/card-resora.png" width="206" alt="Resora: Search, screen and review papers. 50,000+ papers, FAISS search"></a>
+  <a href="https://github.com/waqi786/Smart-Medicine-Recognition-Application"><img src="images/card-medicine.png" width="206" alt="Smart Medicine: Identify a pill from one photo. 88.8% accuracy, Keras Flask API"></a>
+  <a href="https://github.com/waqi786/zeel-game-feed"><img src="images/card-zeel.png" width="206" alt="ZEEL: A vertical feed of mini-games. React TypeScript, Express Prisma"></a>
+  <a href="https://github.com/waqi786/rag-ragops"><img src="images/card-rag.png" width="206" alt="RAG with RAGOps: Cited answers from your PDFs. 3 nodes Qdrant, Docker Grafana"></a>
+  <a href="https://github.com/waqi786/gym-tracker"><img src="images/card-gym.png" width="206" alt="Gym Tracker API: REST API with login and roles. FastAPI Python, JWT login"></a>
+</p>
+
+<h3 align="center">What I work with</h3>
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/github-small.png">
-    <img src="assets/github.png" width="840" alt="1,675 GitHub contributions in the last year, as of 24 December 2026">
+    <source media="(max-width: 600px)" srcset="images/tools-small.png">
+    <img src="images/tools.png" width="840" alt="PyTorch, TensorFlow, Keras, Scikit-learn, Pandas, NumPy, Python, Transformers, LangChain, Jupyter, Plotly, MLflow, FastAPI, Flask, PostgreSQL, MySQL, SQLite, Docker, Kotlin, Android, Firebase, React, Linux, Git">
   </picture>
 </p>
 
+<h3 align="center">GitHub and Kaggle</h3>
+
 <p align="center">
-  <a href="https://www.kaggle.com/waqi786">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/kaggle-small.png">
-      <img src="assets/kaggle.png" width="840" alt="Kaggle Expert in Datasets, Notebooks and Discussions">
-    </picture>
-  </a>
+  <a href="https://github.com/waqi786?tab=repositories"><img src="images/github.png" width="417" alt="1,675 GitHub contributions in the last year, as of 24 December 2026"></a>
+  <a href="https://www.kaggle.com/waqi786"><img src="images/kaggle.png" width="417" alt="Kaggle Expert in Datasets, Notebooks and Discussions"></a>
 </p>
 
-## Who I have worked with
+<h3 align="center">Research collaborations</h3>
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/collaborations-small.png">
-    <img src="assets/collaborations.png" width="840" alt="Research work with people in the USA, Japan, Malaysia, Saudi Arabia, Pakistan and Australia">
+    <source media="(max-width: 600px)" srcset="images/collaborations-small.png">
+    <img src="images/collaborations.png" width="840" alt="Research work with people in the USA, Japan, Malaysia, Saudi Arabia, Pakistan and Australia">
   </picture>
 </p>
